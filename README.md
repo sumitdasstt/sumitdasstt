@@ -35,22 +35,8 @@ I am **Sumit Das**, a final-year **B.Tech Computer Science & Engineering** under
 
 My work sits at the intersection of **Frontend Engineering** and **Applied Computer Vision**. On the product side, I design high-contrast, fluid user interfaces, custom browser extensions, and cross-platform WebView applications. On the research side, I develop deep learning pipelines for post-disaster satellite and UAV imagery, focusing on calibrated damage assessment and emergency pathfinding.
 
-```ts
-const sumit = {
-  role: "Frontend Developer & ML Researcher",
-  education: "B.Tech in Computer Science & Engineering (2023–2027)",
-  institution: "Guru Nanak Institute of Technology (GNIT), MAKAUT",
-  location: "Kolkata, West Bengal, India",
-  focusAreas: [
-    "Frontend Architecture & Interactive UI/UX",
-    "Chrome Extensions & Android WebView Systems",
-    "Semantic Segmentation & Computer Vision",
-    "Model Calibration & Emergency Route Planning"
-  ],
-  currentlyWorkingOn: "IEEE Research Paper & Patent Documentation for Satellite-UAV Disaster Triage",
-  openTo: ["Frontend Developer Roles", "Software Engineering Internships", "Research Collaborations"]
-};
-```
+- 🔭 **Currently working on:** IEEE Research Paper & Patent Documentation for Satellite-UAV Disaster Triage
+- 🤝 **Open to:** Frontend Developer Roles · Software Engineering Internships · Research Collaborations
 
 ---
 
