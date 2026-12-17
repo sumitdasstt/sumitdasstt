@@ -2,7 +2,7 @@
 <!--                      ANIMATED HEADER                      -->
 <!-- ========================================================= -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4C1D95,100:8B5CF6&height=210&section=header&text=Sumit%20Das&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%E2%80%A2%20Computer%20Vision%20%26%20ML%20Researcher&descAlignY=62&descSize=18" alt="Sumit Das Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4C1D95,100:8B5CF6&height=210&section=header&text=Sumit%20Das&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%E2%80%A2%20Computer%20Vision%20%26amp%3B%20ML%20Researcher&descAlignY=62&descSize=18" alt="Sumit Das Header Banner" />
 </div>
 
 <!-- ========================================================= -->
